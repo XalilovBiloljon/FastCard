@@ -1,0 +1,1 @@
+export let adres = "http://localhost:8000"

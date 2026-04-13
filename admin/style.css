@@ -1,0 +1,61 @@
+*
+{
+    margin: 0%;
+}
+.btn,.btnprev,.btnnext
+{
+    width: 36px;
+    height: 36px;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+
+}
+.btn:hover ,.btnprev:hover ,.btnnext:hover
+{
+    background-color: #ECF2FF;
+    border-radius: 4px;
+    color: #1E5EFF;
+}
+td
+{
+    padding: 10px;
+}
+tr
+{
+    border-bottom: 1px solid gray;
+}
+.btnclose,.btnc
+{
+    width: 120px;
+    height: 40px;
+    border: 1px solid #E2E8F0;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+     color: #2563EB;
+     background-color: transparent;
+     cursor: pointer;
+}
+.btnadd
+{
+    width: 120px;
+    height: 40px;
+    border: 1px solid #E2E8F0;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+     color: white;
+     background-color: #2563EB;
+     cursor: pointer;
+}
+.btnDelete
+{
+    cursor: pointer;
+}
+.btnEdit
+{
+    cursor: pointer;
+}

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit</title>
+    <link rel="stylesheet" href="../style.css">
+        <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+
+     <nav style="height: 64px; background-color: #1C2536; box-shadow: 0px 1px 4px 0px #15223214; padding-top: 8px; padding-right: 28px; padding-bottom: 8px; padding-left: 28px; display: flex; align-items: center; justify-content: space-between;">
+<img src="../Group 1116606595 (1).png" alt="">
+<input style="width: 500px; background-color: transparent; color: white; outline: none; border: none;" type="text" placeholder="Search...">
+
+<div style="display: flex; align-items: center; gap: 20px;">
+<img src="../notifications.png" alt="">
+<img src="../user (2).png" alt="">
+</div>
+    </nav>
+
+    <main>
+
+          <div style="display: flex; align-items: start; justify-content: start; gap: 50px;">
+
+            <div style="background-color: #1C2536; width: 290px; height: 1250px;">
+   <a href="../Dashboard/Dashboard.html"> <img style="cursor: pointer; margin-top: 20px; margin-left: 15px;" src="../1 (2).png" alt=""></a>
+   <a href="../Orders/Orders.html"><img style="cursor: pointer; margin-top: 5px; margin-left: 15px;" src="../02 (1).png" alt=""></a> 
+  <a href="../Products/Products.html"> <img style="cursor: pointer; margin-top: 5px; margin-left: 15px;" src="../4 (1).png" alt=""></a>
+    <img style="cursor: pointer; margin-top: 5px; margin-left: 15px;" src="../5 (1).png" alt="">
+</div>
+
+<div style="width: 1200px; margin-top: 30px;">
+
+<form class="formEdit">
+    <div style="display: flex; align-items: center; justify-content: space-between; ">
+<h1 style="font-weight: 700; font-family: sans-serif;">Products / Add new</h1>
+<div style="display: flex; align-items: center; gap: 10px;">
+<button class="btnc" type="button">Cancel</button>
+<button class="btnadd" type="submit">Save</button>
+</div>
+    </div>
+
+<div style="display: flex; align-items: start; margin-top: 30px; gap: 40px;">
+    <!-- Inputho -->
+<div>
+<h1 style="font-size: 16px; font-weight: 700; color: #131523;">Information</h1>
+
+<div style="display: flex; align-items: center; gap: 10px; margin-top: 10px;">
+<input style="width: 443px; padding: 14px; border: 1px solid #E5E5E5;outline: none;" name="name" type="text" placeholder="Product name">
+<input style="width: 128px; padding: 14px; border: 1px solid #E5E5E5;outline: none; " type="text" placeholder="Code">
+</div>
+
+<div style="margin-top: 20px; display: flex; flex-direction: column;">
+<img style="width: 640px; height: 41px;" src="../div.ql-toolbar.png" alt="">
+<textarea style="width: 610px; padding: 14px; height: 177px; outline: none;  border: 1px solid #E5E5E5;">Description</textarea>
+</div>
+
+<div style="display: flex; align-items: center; gap: 10px; margin-top: 30px;">
+<select name="category" style="width: 312px; padding: 14px; border: 1px solid #E5E5E5;outline: none; border-radius: 4px;">
+    <option value="women">Woman’s Fashion</option>
+    <option value="men">Men’s Fashion</option>
+    <option value="electronics">Electronics</option>
+    <option value="Medicine">Medicine</option>
+    <option value="sport">Sports & Outdoor</option>
+    <option value="kids">Baby’s & Toys</option>
+    <option value="pets">Groceries & Pets</option>
+</select>
+<select style="width: 312px; padding: 14px; border: 1px solid #E5E5E5;outline: none; border-radius: 4px;">
+    <option value="women">Brands</option>
+ 
+</select>
+</div>
+
+<div style="margin-top: 40px;">
+<h1 style="font-size: 16px; font-weight: 700; color: #131523;">Price</h1>
+<div style="margin-top: 15px; display: flex; align-items: center; gap: 10px;">
+<input style="width: 175px; padding: 14px;  border: 1px solid #E5E5E5;outline: none;" name="price" type="number" placeholder="Product price">
+<input style="width: 175px; padding: 14px;  border: 1px solid #E5E5E5;outline: none;" name="" type="number" placeholder="Discount">
+<input style="width: 175px; padding: 14px;  border: 1px solid #E5E5E5;outline: none;" name="stock" type="number" placeholder="Count">
+</div>
+<img style="margin-top: 20px;" src="../02 Medium.png" alt="">
+</div>
+
+<img style="margin-top: 40px; width: 650px; height: 85px;" src="../Frame 1116606642.png" alt="">
+
+<img style="width: 640px; height: 320px; margin-top: 40px;" src="../Frame 1116606644.png" alt="">
+
+</div>
+<div>
+    <img src="../Tags.png" alt="">
+    <img style="margin-top: 20px;" src="../Tags (1).png" alt="">
+    <div style="margin-top: 25px;">
+<h1 style="font-size: 16px; font-weight: 700; color: #131523;">Images</h1>
+<div style="margin-top: 25px; border: 1px solid #A1A7C4; width: 347px; height: 128px; border-radius: 5px;">
+    <input  style="margin-left: 30px; margin-top: 20px; cursor: pointer;" type="file" name="image" placeholder="Click to upload or drag and drop">
+<img style="width: 60px; height: 60px; margin-left: 150px; margin-top: 20px;" class="imgvay" src="" alt="">
+</div>
+    </div>
+
+    <img style="margin-top: 30px;" src="../Frame 1116606660.png" alt="">
+</div>
+    
+</div>
+
+
+
+</form>
+
+
+
+
+
+</div>
+
+          </div>
+
+
+    </main>
+    
+    <script type="module" src="./edit.js"></script>
+</body>
+</html>

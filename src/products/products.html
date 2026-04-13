@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRODUCTS</title>
+    <link rel="stylesheet" href="../style.css">
+     <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+    
+<nav style="display: flex; align-items: center; justify-content: space-around; height: 72px;border-bottom: 1px solid #0000001A">
+<img src="../Group 1116606595.png" alt="">
+<div style="display: flex; align-items: center; gap: 15px;">
+
+<a style="text-decoration: none;" href="../../src/home/home.html"><h1 style="font-size: 16px; font-weight: 400; color: #000000;">Home</h1></a> 
+    
+<a style="text-decoration: none;"  href="../contact/contact.html"><h1 style="font-size: 16px; font-weight: 400; color: #000000;">Contact</h1></a>
+<a style="text-decoration: none;" href="../About/index.html"><h1 style="font-size: 16px; font-weight: 400; color: #000000;">About</h1></a>
+<a style="text-decoration: none;"  href="../../src/SignUp/signup.html"><h1 style="font-size: 16px; font-weight: 400; color: #000000;">Sign Up</h1></a>
+
+</div>
+
+<div style="display: flex; align-items: center; gap: 15px;">
+<input style="width: 240px; padding: 11px; background-color: #F5F5F5; border: none; border-radius: 4px; outline: none; outline: none; " type="text" placeholder="What are you looking for?">
+<a style="text-decoration: none;"  href="../Wishlist/wishlist.html"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="hert">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+</svg></a>
+<div style="width: 32px; height: 32px;">
+    <a href="../karzinka/karzinka.html"> <img src="../Cart1.png" alt=""></a>
+    <div style="width: 16px; height: 16px; border-radius: 50%; background-color: #DB4444; position: relative; top: -35px; left: 15px;">
+        <h1 class="h1karzina" style="font-size: 12px; text-align: center; padding-top: 1px; color: white; font-weight: 400; font-family: sans-serif;">0</h1>
+    </div>
+
+</div>
+
+ <div class="dropdown">
+  <button class="dropbtn"><img src="../user (1).png" alt=""></button>
+  <div class="dropdown-content">
+  <a class="btnAcaount" href="../acount/acount.html"><img src="../Frame 769.png" alt=""></a>
+  <a class="btnkarzina" href="#"><img src="../Frame 770.png" alt=""></a>
+  <a class="btnclose" href="#"><img src="../Frame 772.png" alt=""></a>
+  </div>
+</div>
+</div>
+    </nav>
+
+
+    <main style="max-width: 1170px; margin: auto; margin-top: 50px;">
+<div style="display: flex; align-items: center; justify-content: space-between;">
+<div style="display: flex; align-items: center; gap: 10px;">
+    <h1 style="font-size: 16px; font-weight: 400; font-family: sans-serif; color: gray;">Home</h1>
+    <h1 style="font-size: 16px; font-weight: 400; font-family: sans-serif; color: rgb(0, 0, 0);">/</h1>
+    <h1 style="font-size: 16px; font-weight: 400; font-family: sans-serif; color: rgb(0, 0, 0);">Explore Our Products</h1>
+</div>
+<select class="select">
+    <option value="">Popular</option>
+</select>
+</div>
+
+
+<div style="margin-top: 70px; display: flex; align-items: start; justify-content: space-between;">
+<div style="width: 240px; ">
+<div style="border-top: 1px solid #DEE2E7">
+    <h1   style="font-size: 18px; font-weight: 600; font-family: sans-serif; margin-top: 10px;">Category</h1>
+    <h1  class="btnAllproduct" style="font-size: 18px; font-weight: 500; font-family: sans-serif; color: #DB4444; margin-top: 20px;cursor: pointer; ">All products</h1>
+    <h1  class="btnElectronics" style="font-size: 18px; font-weight: 500; font-family: sans-serif; margin-top: 15px; color: #505050; cursor: pointer;">Electronics</h1>
+    <h1  class="btnhome" style="font-size: 18px; font-weight: 500; font-family: sans-serif; margin-top: 15px; color: #505050; cursor: pointer;">Home & Lifestyle</h1>
+    <h1  class="btnMedicine" style="font-size: 18px; font-weight: 500; font-family: sans-serif; margin-top: 15px; color: #505050; cursor: pointer;">Medicine</h1>
+    <h1  class="btnsport" style="font-size: 18px; font-weight: 500; font-family: sans-serif; margin-top: 15px; color: #505050; cursor: pointer;">Sports & Outdoor</h1>
+    <h1  class="btnseall" style="font-size: 18px; font-weight: 400; font-family: sans-serif; margin-top: 15px; color: #DB4444; cursor: pointer;">See all</h1>
+</div>
+
+<div style="border-top: 1px solid #DEE2E7;margin-top: 20px;">
+    <h1 style="font-size: 18px; font-weight: 600; font-family: sans-serif; margin-top: 10px;">Brands</h1>
+   <div style="display: flex; align-items: center; gap: 15px; margin-top: 20px;">
+<input style="width: 20px; height: 20px; border: 2px solid #BDBDBD;border-radius: 5px"  type="checkbox">
+<h1 style="font-weight: 400; font-size: 18px; color: #1C1C1C; ">Samsung</h1>
+   </div>
+   <div style="display: flex; align-items: center; gap: 15px; margin-top: 15px;">
+<input style="width: 20px; height: 20px; border: 2px solid #BDBDBD;border-radius: 5px"  type="checkbox">
+<h1 style="font-weight: 400; font-size: 18px; color: #1C1C1C; ">Apple</h1>
+   </div>
+   <div style="display: flex; align-items: center; gap: 15px; margin-top: 15px;">
+<input style="width: 20px; height: 20px; border: 2px solid #BDBDBD;border-radius: 5px"  type="checkbox">
+<h1 style="font-weight: 400; font-size: 18px; color: #1C1C1C; ">Huawei</h1>
+   </div>
+   <div style="display: flex; align-items: center; gap: 15px; margin-top: 15px;">
+<input style="width: 20px; height: 20px; border: 2px solid #BDBDBD;border-radius: 5px"  type="checkbox">
+<h1 style="font-weight: 400; font-size: 18px; color: #1C1C1C; ">Pocco</h1>
+   </div>
+   <div style="display: flex; align-items: center; gap: 15px; margin-top: 15px;">
+<input style="width: 20px; height: 20px; border: 2px solid #BDBDBD;border-radius: 5px"  type="checkbox">
+<h1 style="font-weight: 400; font-size: 18px; color: #1C1C1C; ">Lenovo</h1>
+   </div>
+    <h1 style="font-size: 18px; font-weight: 400; font-family: sans-serif; margin-top: 15px; color: #DB4444;">See all</h1>
+</div>
+
+
+<div style="border-top: 1px solid #DEE2E7;margin-top: 20px;">
+    <h1 style="font-size: 18px; font-weight: 600; font-family: sans-serif; margin-top: 10px;">Features</h1>
+   <div style="display: flex; align-items: center; gap: 15px; margin-top: 20px;">
+<input style="width: 20px; height: 20px; border: 2px solid #BDBDBD;border-radius: 5px"  type="checkbox">
+<h1 style="font-weight: 400; font-size: 18px; color: #1C1C1C; ">Metallic</h1>
+   </div>
+   <div style="display: flex; align-items: center; gap: 15px; margin-top: 15px;">
+<input style="width: 20px; height: 20px; border: 2px solid #BDBDBD;border-radius: 5px"  type="checkbox">
+<h1 style="font-weight: 400; font-size: 18px; color: #1C1C1C; ">Plastic cover</h1>
+   </div>
+   <div style="display: flex; align-items: center; gap: 15px; margin-top: 15px;">
+<input style="width: 20px; height: 20px; border: 2px solid #BDBDBD;border-radius: 5px"  type="checkbox">
+<h1 style="font-weight: 400; font-size: 18px; color: #1C1C1C; ">8GB Ram</h1>
+   </div>
+   <div style="display: flex; align-items: center; gap: 15px; margin-top: 15px;">
+<input style="width: 20px; height: 20px; border: 2px solid #BDBDBD;border-radius: 5px"  type="checkbox">
+<h1 style="font-weight: 400; font-size: 18px; color: #1C1C1C; ">Super power</h1>
+   </div>
+   <div style="display: flex; align-items: center; gap: 15px; margin-top: 15px;">
+<input style="width: 20px; height: 20px; border: 2px solid #BDBDBD;border-radius: 5px"  type="checkbox">
+<h1 style="font-weight: 400; font-size: 18px; color: #1C1C1C; ">Large Memory</h1>
+   </div>
+    <h1 style="font-size: 18px; font-weight: 400; font-family: sans-serif; margin-top: 15px; color: #DB4444;">See all</h1>
+</div>
+
+<div style="border-top: 1px solid #DEE2E7;margin-top: 20px;">
+    <h1 style="font-size: 18px; font-weight: 600; font-family: sans-serif; margin-top: 10px;">Price range</h1>
+<input class="range" min="0" max="10000" step="1" style="width: 240px; margin-top: 20px; color: #DB4444; accent-color:#DB4444 ;" type="range">
+<div style="display: flex; align-items: center; margin-top: 15px; justify-content: space-between;">
+<legend style="width: 106px; height: 56px; border: 1px solid gray; font-size: 12px; color: gray;">min
+<h1 class="h2range">0</h1>
+</legend>
+<legend style="width: 106px; height: 56px; border: 1px solid gray; font-size: 12px; color: gray;">max
+<h1 class="rangeh1" style="font-size: 16px;"></h1>
+</legend>
+</div>
+<button style="font-size: 16px; color: #DB4444; font-weight: 500; border: 1px solid #DB4444;width: 240px; height: 44px; background-color: transparent; margin-top: 15px; border-radius: 4px;">Apply</button>
+    <h1 style="font-size: 18px; font-weight: 400; font-family: sans-serif; margin-top: 15px; color: #DB4444;">See all</h1>
+</div>
+
+<div style="border-top: 1px solid #DEE2E7;margin-top: 20px;">
+    <h1 style="font-size: 18px; font-weight: 600; font-family: sans-serif; margin-top: 10px;">Condition</h1>
+   <div style="display: flex; align-items: center; gap: 15px; margin-top: 20px;">
+<input style="width: 20px; height: 20px; border: 2px solid #BDBDBD;border-radius: 5px"  type="checkbox">
+<h1 style="font-weight: 400; font-size: 18px; color: #1C1C1C; ">Any</h1>
+   </div>
+   <div style="display: flex; align-items: center; gap: 15px; margin-top: 15px;">
+<input style="width: 20px; height: 20px; border: 2px solid #BDBDBD;border-radius: 5px"  type="checkbox">
+<h1 style="font-weight: 400; font-size: 18px; color: #1C1C1C; ">Refurbished</h1>
+   </div>
+   <div style="display: flex; align-items: center; gap: 15px; margin-top: 15px;">
+<input style="width: 20px; height: 20px; border: 2px solid #BDBDBD;border-radius: 5px"  type="checkbox">
+<h1 style="font-weight: 400; font-size: 18px; color: #1C1C1C; ">Brand new</h1>
+   </div>
+   <div style="display: flex; align-items: center; gap: 15px; margin-top: 15px;">
+<input style="width: 20px; height: 20px; border: 2px solid #BDBDBD;border-radius: 5px"  type="checkbox">
+<h1 style="font-weight: 400; font-size: 18px; color: #1C1C1C; ">Old items</h1>
+   </div>
+
+</div>
+
+<div style="border-top: 1px solid #DEE2E7;margin-top: 20px;">
+    <h1 style="font-size: 18px; font-weight: 600; font-family: sans-serif; margin-top: 10px;">Ratings</h1>
+   <div style="display: flex; align-items: center; gap: 15px; margin-top: 20px;">
+<input style="width: 20px; height: 20px; border: 2px solid #BDBDBD;border-radius: 5px"  type="checkbox">
+<img src="../rating.png" alt="">
+   </div>
+   <div style="display: flex; align-items: center; gap: 15px; margin-top: 15px;">
+<input style="width: 20px; height: 20px; border: 2px solid #BDBDBD;border-radius: 5px"  type="checkbox">
+<img src="../rating 1.png" alt="">
+   </div>
+   <div style="display: flex; align-items: center; gap: 15px; margin-top: 15px;">
+<input style="width: 20px; height: 20px; border: 2px solid #BDBDBD;border-radius: 5px"  type="checkbox">
+<img src="../rating 2.png" alt="">
+   </div>
+   <div style="display: flex; align-items: center; gap: 15px; margin-top: 15px;">
+<input style="width: 20px; height: 20px; border: 2px solid #BDBDBD;border-radius: 5px"  type="checkbox">
+<img src="../rating 3.png" alt="">
+   </div>
+
+</div>
+
+</div>
+
+<!-- PRODUCT -->
+<div class="divpraduct" style="display: flex; align-items: center; gap: 30px; flex-wrap: wrap; width: 870px;">
+
+
+</div>
+
+</div>
+<button style="width: 234px; height: 56px; background-color: #DB4444;  border-radius: 4px; border: none; color: white; font-size: 16px; font-weight: 500; display: block; margin: auto;margin-top: 35px; ">More Products</button>
+
+    </main>
+    
+      <footer style="background: #000000; height: 360px; margin-top: 150px;">
+<div style="width: 1190px; margin: auto; padding-top: 50px; display: flex; align-items: start; justify-content: space-between;">
+
+<div>
+    <h1 style="font-size: 24px; color: white; font-weight: 700;">Exclusive</h1>
+    <h1 style="font-size: 20px; color: white; font-weight: 500; margin-top: 15px;">Subscribe</h1>
+    <h1 style="font-size: 16px; color: white; font-weight: 400; margin-top: 15px;">Get 10% off your first order</h1>
+    <input style="width: 217px; border-radius: 4px; border: 1.5px solid #FAFAFA;padding: 12px; outline: none; background-color: transparent; color: white; margin-top: 15px;" type="text" placeholder="Enter your email">
+
+</div>
+
+<div style="width: 175px;">
+     <h1 style="font-size: 20px; color: white; font-weight: 500; ">Support</h1>
+         <h1 style="font-size: 16px; color: white; font-weight: 400; margin-top: 15px; line-height: 24px; ">111 Bijoy sarani, Dhaka,  DH 1515, Bangladesh.</h1>
+         <h1 style="font-size: 16px; color: white; font-weight: 400; margin-top: 10px; line-height: 24px; ">exclusive@gmail.com</h1>
+         <h1 style="font-size: 16px; color: white; font-weight: 400; margin-top: 10px; line-height: 24px; ">+88015-88888-9999</h1>
+</div>
+
+<div style="width: 94px;">
+ <h1 style="font-size: 20px; color: white; font-weight: 500; ">Account</h1>
+ <h1 style="font-size: 16px; color: white; font-weight: 400; margin-top: 15px; ">My Account</h1>
+ <h1 style="font-size: 16px; color: white; font-weight: 400; margin-top: 15px; ">Cart</h1>
+ <h1 style="font-size: 16px; color: white; font-weight: 400; margin-top: 15px; ">Wishlist</h1>
+ <h1 style="font-size: 16px; color: white; font-weight: 400; margin-top: 15px; ">Shop</h1>
+</div>
+
+<div style="width: 109px;">
+ <h1 style="font-size: 20px; color: white; font-weight: 500; ">Quick Link</h1>
+ <h1 style="font-size: 16px; color: white; font-weight: 400; margin-top: 15px; ">Privacy Policy</h1>
+ <h1 style="font-size: 16px; color: white; font-weight: 400; margin-top: 15px; ">Terms Of Use</h1>
+ <h1 style="font-size: 16px; color: white; font-weight: 400; margin-top: 15px; ">FAQ</h1>
+ <h1 style="font-size: 16px; color: white; font-weight: 400; margin-top: 15px; ">Contact</h1>
+</div>
+
+<div>
+     <h1 style="font-size: 20px; color: white; font-weight: 500; ">Social </h1>
+     <img style="margin-top: 15px;" src="../Frame 741.png" alt="">
+</div>
+
+</div>
+
+
+<div style="height: 40px; border-top: 1px solid #FFFFFF;margin-top: 70px;">
+    <h1 style="font-size: 16px; color: #6b6b6b; font-weight: 400; text-align: center; margin: 30px;">Copyright Rimel 2022. All right reserved</h1>
+</div>
+    </footer>
+
+    <script type="module" src="./product.js"></script>
+
+</body>
+</html>
